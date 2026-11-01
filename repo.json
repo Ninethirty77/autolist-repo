@@ -3,7 +3,7 @@
     "Author": "BlueWaveXIV",
     "Name": "AutoList",
     "InternalName": "AutoList",
-    "AssemblyVersion": "0.1.0.103",
+    "AssemblyVersion": "0.1.0.104",
     "Description": "AutoList turns retainer Market Board chores into supervised AutoList, AutoRefresh, and AutoTidy workflows with a small in-game tray that lights up when your character is ready to start.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -27,7 +27,7 @@
     "RepoUrl": "https://github.com/Ninethirty77/autolist-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1793539884",
-    "Changelog": "Faster AutoList: matching stacks reuse a verified external competitor quote for up to two minutes, including across retainers, without reopening market comparison. Minimum prices, HQ/NQ rules, own-retainer protection and confirmation checks remain intact. Expired quotes and changed context force fresh lookups; errors and Free Market Price never seed price memory.\nThe overlay is hidden until a character is logged in and the local player is available. Saved overlay visibility and position are preserved.\nAll 224 automated checks pass. Released for in-game testing; native quote-reuse and logout/login visibility checks remain pending."
+    "LastUpdate": "1793574536",
+    "Changelog": "Removed fixed Free Market Price. Only after confirming no eligible live competitors, AutoList uses a reliable Materia completed-sale average, then Japan if Materia data is unavailable or unreliable; otherwise it leaves the item unlisted.\nRequires recent uploads and at least three matching-quality sales in four days after outlier filtering. Minimum prices, HQ/NQ rules and own-retainer protection remain; historical averages are not undercut.\nAsynchronous bounded requests, cancellation and short-lived historical caching keep lookups responsive. Old fixed-price settings are dropped on save without losing approvals or other rules. AutoRefresh remains competitor-only.\nAll 276 automated checks pass. Native workflow timing, price suitability and settlement remain for in-game testing."
   }
 ]
